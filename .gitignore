@@ -1,0 +1,42 @@
+# Build outputs (CMake / Make / Visual Studio)
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.exe
+*.out
+
+# Visual Studio / MSVC
+.vs/
+*.sln
+*.vcxproj*
+*.user
+*.filters
+
+# VS Code
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+*.code-workspace
+
+# Runtime data files (nếu muốn giữ mẫu trong data/, bỏ comment 4 dòng dưới nếu không muốn track dữ liệu runtime)
+# build/*.txt
+# Admin.txt
+# Book.txt
+# LoanSlip.txt
+# Reader.txt
+
+# OS & editors
+.DS_Store
+Thumbs.db
+*.swp
+*~

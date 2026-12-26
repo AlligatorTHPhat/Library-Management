@@ -1,0 +1,3 @@
+ID001|Book A|Author A|Publisher A |10.99|21/10/2019|200|20/1/2022|0
+ID002|Book B|Author B|Publisher B |12.99|9/2/2010|200|15/2/2022|1
+ID003|Book C|Author C|Publisher C |11.99|14/6/2002|200|18/12/2022|0
